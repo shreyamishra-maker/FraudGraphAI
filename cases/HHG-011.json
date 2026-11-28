@@ -54,7 +54,7 @@
     "initial": [
       {
         "action": "DECLINE_TRANSACTION",
-        "route": "L1",
+        "route": "L2",
         "reason": "R5: testing sequence detected."
       },
       {
@@ -64,14 +64,14 @@
       },
       {
         "action": "BLOCK_CARD",
-        "route": "L1",
+        "route": "L2",
         "reason": "R5: purchase over $100 is part of the episode."
       }
     ],
     "final": [
       {
         "action": "DECLINE_TRANSACTION",
-        "route": "L1",
+        "route": "L2",
         "reason": "R5: testing sequence detected."
       },
       {
@@ -81,7 +81,7 @@
       },
       {
         "action": "BLOCK_CARD",
-        "route": "L1",
+        "route": "L2",
         "reason": "R5: purchase over $100 is part of the episode."
       }
     ],
