@@ -48,7 +48,7 @@
     "initial": [
       {
         "action": "BLOCK_CARD",
-        "route": "L1",
+        "route": "L2",
         "reason": "R2: strong fraud/customer-denial evidence."
       },
       {
@@ -70,7 +70,7 @@
     "final": [
       {
         "action": "BLOCK_CARD",
-        "route": "L1",
+        "route": "L2",
         "reason": "R2: strong fraud/customer-denial evidence."
       },
       {
