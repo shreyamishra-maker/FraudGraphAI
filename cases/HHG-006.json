@@ -54,7 +54,7 @@
     "initial": [
       {
         "action": "BLOCK_CARD",
-        "route": "L1",
+        "route": "L2",
         "reason": "R2: strong fraud/customer-denial evidence."
       },
       {
@@ -74,14 +74,14 @@
       },
       {
         "action": "ESCALATE_TO_ANALYST",
-        "route": "auto",
+        "route": "L2",
         "reason": "R9: undocumented activity requires analyst escalation."
       }
     ],
     "final": [
       {
         "action": "BLOCK_CARD",
-        "route": "L1",
+        "route": "L2",
         "reason": "R2: strong fraud/customer-denial evidence."
       },
       {
@@ -101,7 +101,7 @@
       },
       {
         "action": "ESCALATE_TO_ANALYST",
-        "route": "auto",
+        "route": "L2",
         "reason": "R9: undocumented activity requires analyst escalation."
       }
     ],
