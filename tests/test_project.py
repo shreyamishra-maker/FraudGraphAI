@@ -143,5 +143,16 @@ class BenchmarkArtifactTests(unittest.TestCase):
             validate_case_artifact(data, "HHG-001")
 
 
+    def test_all_benchmark_action_routes_match_current_policy(self):
+        cases_dir = ROOT / "cases"
+        for path in sorted(cases_dir.glob("HHG-*.json")):
+            data = json.loads(path.read_text(encoding="utf-8"))
+            for stage in ("initial", "final"):
+                for item in data["next_best_actions"][stage]:
+                    with self.subTest(case=path.stem, stage=stage, action=item["action"]):
+                        expected = allowed(item["action"])["route"]
+                        self.assertEqual(item.get("route"), expected)
+
+
 if __name__ == "__main__":
     unittest.main()
